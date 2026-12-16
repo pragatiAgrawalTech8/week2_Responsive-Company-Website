@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeIntern | Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR (same as other pages, "active" is on Contact) ===== -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">We<span>Intern</span></a>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ===== PAGE BANNER ===== -->
+        <section class="page-banner">
+            <div class="container">
+                <h1>Contact Us</h1>
+                <p>Have a question or a project in mind? We would love to hear from you.</p>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT SECTION ===== -->
+        <section class="contact">
+            <div class="container contact-grid">
+
+                <!-- Contact details -->
+                <div class="contact-info">
+                    <h2>Get in Touch</h2>
+                    <p>Fill out the form and our team will reply within 24 hours.</p>
+
+                    <ul class="info-list">
+                        <li><span>📍</span> 123 Tech Park, Bhopal, India</li>
+                        <li><span>📞</span> +91 98765 43210</li>
+                        <li><span>✉️</span> hello@weintern.com</li>
+                        <li><span>🕒</span> Mon - Fri, 9:00 AM - 6:00 PM</li>
+                    </ul>
+                </div>
+
+                <!-- Contact form (novalidate = we use our own JS validation) -->
+                <form class="contact-form" id="contact-form" novalidate>
+
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name">
+                        <small class="error-msg"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com">
+                        <small class="error-msg"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number (optional)</label>
+                        <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number">
+                        <small class="error-msg"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="How can we help?">
+                        <small class="error-msg"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5"
+                            placeholder="Write your message here..."></textarea>
+                        <small class="error-msg"></small>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+
+                    <!-- Success message (hidden until form is valid) -->
+                    <p class="form-success" id="form-success">
+                        ✅ Thank you! Your message has been sent successfully.
+                    </p>
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER (same on all pages) ===== -->
+    <footer class="footer">
+        <div class="container footer-grid">
+
+            <!-- Column 1: Brand + social icons -->
+            <div class="footer-col">
+                <a href="index.html" class="logo">We<span>Intern</span></a>
+                <p class="footer-about">
+                    Building modern digital solutions that help businesses grow.
+                </p>
+
+                <!-- Social icons (replace # with your real profile links) -->
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook" target="_blank" rel="noopener">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="#" aria-label="Twitter" target="_blank" rel="noopener">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+                    <a href="#" aria-label="LinkedIn" target="_blank" rel="noopener">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" aria-label="Instagram" target="_blank" rel="noopener">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Column 2: Quick links -->
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Services -->
+            <div class="footer-col">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="services.html">Web Development</a></li>
+                    <li><a href="services.html">Mobile Apps</a></li>
+                    <li><a href="services.html">UI/UX Design</a></li>
+                    <li><a href="services.html">Cloud &amp; Hosting</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4: Contact info -->
+            <div class="footer-col">
+                <h3>Contact</h3>
+                <ul>
+                    <li>123 Tech Park, Bhopal, India</li>
+                    <li>+91 98765 43210</li>
+                    <li>hello@weintern.com</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Copyright bar -->
+        <div class="footer-bottom">
+            <p>&copy; 2026 WeIntern Pvt Ltd. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
